@@ -5,27 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f0ac35fa-b0ff-4939-b2f2-9245772a147c" name="Changes" comment="1">
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z10.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z11.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z12.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z13.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z14.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z15.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z16.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z17.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z18.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z19.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z6.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z7.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z8.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Practicum 3/z9.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classwork/fd.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classwork/odin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution10.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution6.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution7.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution8.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practicum 4/solution9.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/classwork/cl2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/classwork/cl3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/classwork/cl4.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -86,7 +78,20 @@
     "Python.Zadanie6.executor": "Run",
     "Python.Zadanie7.executor": "Run",
     "Python.Zadanie8.executor": "Run",
+    "Python.cl2.executor": "Run",
+    "Python.cl3.executor": "Run",
+    "Python.cl4.executor": "Run",
     "Python.odin.executor": "Run",
+    "Python.solution1.executor": "Run",
+    "Python.solution10.executor": "Run",
+    "Python.solution2.executor": "Run",
+    "Python.solution3.executor": "Run",
+    "Python.solution4.executor": "Run",
+    "Python.solution5.executor": "Run",
+    "Python.solution6.executor": "Run",
+    "Python.solution7.executor": "Run",
+    "Python.solution8.executor": "Run",
+    "Python.solution9.executor": "Run",
     "Python.z1.executor": "Run",
     "Python.z10.executor": "Run",
     "Python.z11.executor": "Run",
@@ -118,6 +123,8 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
     "last_opened_file_path": "/Users/matveichernyak/PycharmProjects/NsuChernyakPython",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
@@ -261,7 +268,15 @@
       <option name="project" value="LOCAL" />
       <updated>1791710226310</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="1">
+      <option name="closed" value="true" />
+      <created>1793876492768</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1793876492768</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
